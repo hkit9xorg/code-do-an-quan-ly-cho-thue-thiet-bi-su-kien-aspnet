@@ -2,7 +2,7 @@
 
 Đồ án CNTT quản lý cho thuê thiết bị sự kiện ASP.NET Core C#: đặt lịch chống trùng, thuê lẻ/gói, tiền cọc, giao trả, hoàn cọc, báo cáo doanh thu, kèm báo cáo Word và slide.
 
-> Repo giới thiệu đề tài W00007. Mã nguồn đầy đủ không công khai tại đây; xem ảnh giao diện, video demo, tài liệu và điều kiện bàn giao tại trang sản phẩm.
+> Repo giới thiệu đề tài W007. Mã nguồn đầy đủ không công khai tại đây; xem ảnh giao diện, video demo, tài liệu và điều kiện bàn giao tại trang sản phẩm.
 
 ## Đề tài giải quyết gì?
 
@@ -33,6 +33,6 @@ Báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, ảnh giao diện và dữ
 
 ## Xem demo và chi tiết
 
-[W00007 trên Hỗ Trợ Lập Trình](https://hotrolaptrinh.github.io/products/w00007-quan-ly-cho-thue-thiet-bi-su-kien/)
+[W007 trên Hỗ Trợ Lập Trình](https://hotrolaptrinh.github.io/products/w007-quan-ly-cho-thue-thiet-bi-su-kien/)
 
 Từ khóa: code đồ án, đồ án CNTT, source code đồ án, báo cáo đồ án, code đồ án quản lý cho thuê thiết bị sự kiện asp.net core.
